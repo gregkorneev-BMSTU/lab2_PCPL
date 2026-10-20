@@ -6,7 +6,7 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
 add_executable(lab2
     main.cpp
-    lab_python_oop/rectangle.cpp
-    lab_python_oop/circle.cpp
-    lab_python_oop/square.cpp
+    rectangle.cpp
+    circle.cpp
+    square.cpp
 )

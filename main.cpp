@@ -1,6 +1,6 @@
-#include "lab_python_oop/circle.h"
-#include "lab_python_oop/rectangle.h"
-#include "lab_python_oop/square.h"
+#include "circle.h"
+#include "rectangle.h"
+#include "square.h"
 
 #include <iostream>
 #include <memory>
