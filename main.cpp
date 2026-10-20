@@ -7,7 +7,7 @@
 #include <vector>
 
 int main(int argc, char* argv[]) {
-    int n = 1;
+    int n = 14;
     if (argc > 1) {
         n = std::stoi(argv[1]);
     }
